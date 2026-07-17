@@ -6,7 +6,7 @@ public class test5 {
     static void main(String[] args) {
         int[] arr = new int[10];
         Random r = new Random();
-        for (int i = 0; i < arr.length; i++){
+        for (int i = 0; i < arr.length; ){
             int num = r.nextInt(100) + 1;
             int count = 0;
             for (int j = 0; j < arr.length; j++){
@@ -17,6 +17,7 @@ public class test5 {
             }
             if (count == 0){
                 arr[i] = num;
+                i++;
             }
 
 
