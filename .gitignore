@@ -3,6 +3,9 @@ out/
 *.class
 *.log
 
+jdk-*_doc-all.zip
+jdk-*_doc-all/
+
 .agents/
 
 .idea/workspace.xml
